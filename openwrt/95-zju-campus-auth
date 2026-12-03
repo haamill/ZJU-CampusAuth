@@ -1,0 +1,5 @@
+#!/bin/sh
+# OpenWrt sources this file from hotplug-call. Leave other hooks running.
+if [ "$ACTION" = ifup ] && [ "$INTERFACE" = wwan ]; then
+    /usr/local/sbin/zju-campus-check.sh "$INTERFACE" </dev/null >/dev/null 2>&1 &
+fi
