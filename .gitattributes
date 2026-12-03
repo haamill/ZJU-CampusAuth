@@ -1,0 +1,2 @@
+/openwrt/zju-campus-check.sh text eol=lf
+/openwrt/95-zju-campus-auth text eol=lf
